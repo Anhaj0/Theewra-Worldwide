@@ -4,13 +4,20 @@ export default function Home() {
     return (
         <>
             {/* Hero */}
-            <section className="py-section" style={{ minHeight: '80vh', display: 'flex', alignItems: 'center' }}>
+            <section className="py-section" style={{
+                minHeight: '80vh',
+                display: 'flex',
+                alignItems: 'center',
+                backgroundImage: 'linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.8)), url("https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1920")',
+                backgroundSize: 'cover',
+                backgroundPosition: 'center'
+            }}>
                 <div className="container">
                     <div style={{ maxWidth: '700px' }}>
                         <h1 style={{ fontSize: '3.5rem', marginBottom: '2rem' }}>
                             Strategic clarity in a complex world.
                         </h1>
-                        <p style={{ fontSize: '1.25rem', color: '#555', marginBottom: '3rem', maxWidth: '600px' }}>
+                        <p style={{ fontSize: '1.25rem', color: '#333', marginBottom: '3rem', maxWidth: '600px', fontWeight: '400' }}>
                             We partner with established enterprises to navigate transition, optimize operations, and secure sustainable growth through principled management consulting.
                         </p>
                         <div style={{ display: 'flex', gap: '1rem' }}>
@@ -36,8 +43,12 @@ export default function Home() {
                                 We believe that true business resilience comes from strong foundations—clear governance, efficient processes, and aligned leadership.
                             </p>
                         </div>
-                        <div style={{ background: '#E0E5E9', height: '100%', minHeight: '300px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                            <span style={{ color: '#8A959E', letterSpacing: '2px' }}>[Image: Office Interior / Boardroom]</span>
+                        <div style={{ height: '400px', borderRadius: '8px', overflow: 'hidden', boxShadow: '0 20px 25px -5px rgba(0, 0, 0, 0.1)' }}>
+                            <img
+                                src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&q=80&w=1000"
+                                alt="Consulting Meeting"
+                                style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                            />
                         </div>
                     </div>
                 </div>

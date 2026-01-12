@@ -10,9 +10,14 @@ export default function Services() {
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '5rem' }}>
 
                     {/* Service 1 */}
-                    <div className="grid-2" style={{ borderTop: '1px solid #eee', paddingTop: '3rem' }}>
+                    <div className="grid-2" style={{ borderTop: '1px solid #eee', paddingTop: '3rem', alignItems: 'center' }}>
                         <div>
                             <h2>Business Strategy & Advisory</h2>
+                            <img
+                                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800"
+                                alt="Strategy"
+                                style={{ width: '100%', height: '250px', objectFit: 'cover', borderRadius: '4px', marginTop: '1rem', display: 'block' }}
+                            />
                         </div>
                         <div>
                             <p>
@@ -28,9 +33,14 @@ export default function Services() {
                     </div>
 
                     {/* Service 2 */}
-                    <div className="grid-2" style={{ borderTop: '1px solid #eee', paddingTop: '3rem' }}>
+                    <div className="grid-2" style={{ borderTop: '1px solid #eee', paddingTop: '3rem', alignItems: 'center' }}>
                         <div>
                             <h2>Operational Improvement</h2>
+                            <img
+                                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800"
+                                alt="Operations"
+                                style={{ width: '100%', height: '250px', objectFit: 'cover', borderRadius: '4px', marginTop: '1rem', display: 'block' }}
+                            />
                         </div>
                         <div>
                             <p>
@@ -46,9 +56,14 @@ export default function Services() {
                     </div>
 
                     {/* Service 3 */}
-                    <div className="grid-2" style={{ borderTop: '1px solid #eee', paddingTop: '3rem' }}>
+                    <div className="grid-2" style={{ borderTop: '1px solid #eee', paddingTop: '3rem', alignItems: 'center' }}>
                         <div>
                             <h2>Financial Management</h2>
+                            <img
+                                src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&q=80&w=800"
+                                alt="Finance"
+                                style={{ width: '100%', height: '250px', objectFit: 'cover', borderRadius: '4px', marginTop: '1rem', display: 'block' }}
+                            />
                         </div>
                         <div>
                             <p>

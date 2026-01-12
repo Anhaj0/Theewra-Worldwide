@@ -19,6 +19,11 @@ export default function About() {
                         <p>
                             We have successfully guided clients through economic recessions, policy shifts, and technological disruptions, always maintaining our focus on long-term value creation.
                         </p>
+                        <img
+                            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=800"
+                            alt="Team Meeting"
+                            style={{ width: '100%', height: '300px', objectFit: 'cover', borderRadius: '4px', marginTop: '2rem' }}
+                        />
                     </div>
                     <div style={{ background: '#F4F6F7', padding: '3rem' }}>
                         <h3 style={{ fontSize: '1.2rem', marginBottom: '1.5rem' }}>Our Values</h3>
